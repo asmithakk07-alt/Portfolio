@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal portfolio for an aspiring web developer.">
+  <title>Home | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Your Name home">YN<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">Toggle navigation</span><span></span><span></span>
+    </button>
+    <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero page-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Aspiring web developer</p>
+        <h1>Thoughtful design.<br><span>Useful experiences.</span></h1>
+        <p class="lede">Hi, I'm <strong>Your Name</strong>. I build approachable digital experiences and love turning curious ideas into useful things for the web.</p>
+        <div class="hero-actions"><a class="button button-primary" href="projects.html">Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="contact.html">Let's talk <span aria-hidden="true">→</span></a></div>
+        <p class="hero-note">Currently learning, creating, and looking for the next challenge.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame"><img src="images.jpg" alt="Profile portrait of Your Name"></div>
+        <div class="photo-caption"><span class="caption-mark">✳</span><span>Curiosity<br>in progress</span></div>
+        <span class="visual-orbit orbit-one"></span><span class="visual-orbit orbit-two"></span>
+      </div>
+    </section>
+    <section class="intro-strip">
+      <div class="page-wrap strip-inner"><p>Design-minded, detail-oriented, and always learning.</p><a href="about.html">A little more about me <span aria-hidden="true">→</span></a></div>
+    </section>
+    <section class="home-preview page-wrap">
+      <div class="section-heading"><div><p class="eyebrow">A quick introduction</p><h2>Making the web<br>feel a little more human.</h2></div><a class="text-link" href="about.html">Get to know me <span aria-hidden="true">→</span></a></div>
+      <p class="body-copy">I enjoy bringing structure, clarity, and a touch of personality to every project. This portfolio is a snapshot of what I'm learning and making right now.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-wrap footer-inner"><a class="brand" href="index.html">YN<span>.</span></a><p>Made with care by Your Name</p><p>© <span data-year></span> Your Name</p></div></footer>
+</body>
+</html>
